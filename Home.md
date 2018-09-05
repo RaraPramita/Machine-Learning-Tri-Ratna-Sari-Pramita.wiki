@@ -34,8 +34,9 @@ Algoritma Machine Learning :
 Regression Linear adalah suatu metode yang mengasumsikan relasi antara input variable (X) dan Output variable (Y).
 
 Model Regression Linear
+
 <img src="https://github.com/RaraPramita/Machine-Learning-Tri-Ratna-Sari-Pramita/blob/master/model%20regression%20linear%201.PNG?raw=true"/>
- ![Model ](https://github.com/RaraPramita/Machine-Learning-Tri-Ratna-Sari-Pramita/blob/master/model%20regression%20linear%201.PNG?raw=true)
+
 
 Keterangan :
 
