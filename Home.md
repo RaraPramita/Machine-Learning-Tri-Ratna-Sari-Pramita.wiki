@@ -68,5 +68,6 @@ Fitur 1 dimensi atau 1 input saja disebut Univariate dan regressi yang dihasilka
 lebih dari 1 dimensi disebut Multivariate dan regressi yang dihasilkan disebut hyperplane.
 
 ```
-ode
+Contoh Code Regression Linear:
+
 ```
