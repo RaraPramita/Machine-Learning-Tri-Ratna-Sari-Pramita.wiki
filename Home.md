@@ -33,7 +33,7 @@ Algoritma Machine Learning :
 
 Regression Linear adalah suatu metode yang mengasumsikan relasi antara input variable (X) dan Output variable (Y).
 
-	Model Regression Linear
+Model Regression Linear
  
 
 Keterangan :
@@ -62,5 +62,4 @@ Keterangan :
 •	X = Input / Fitur / Atribut
 
 Fitur 1 dimensi atau 1 input saja disebut Univariate dan regressi yang dihasilkan disebut plane /Line sedangkan Fitur 
-
 lebih dari 1 dimensi disebut Multivariate dan regressi yang dihasilkan disebut hyperplane.
