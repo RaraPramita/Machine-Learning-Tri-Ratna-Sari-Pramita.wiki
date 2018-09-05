@@ -50,7 +50,7 @@ Keterangan :
 
 Atau 
 
- 
+ <img src="https://github.com/RaraPramita/Machine-Learning-Tri-Ratna-Sari-Pramita/blob/master/model%20regression%20linear.PNG?raw=true"/>
 	
 Keterangan :
 
