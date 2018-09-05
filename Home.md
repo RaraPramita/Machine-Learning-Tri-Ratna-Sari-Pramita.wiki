@@ -37,6 +37,7 @@ Model Regression Linear
  
 
 Keterangan :
+
 •	d = Dimensi
 
 •	f ( X ; W) = Output
