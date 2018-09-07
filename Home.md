@@ -71,6 +71,8 @@ Rumus Simple Regression Linear atau Univariate :
 
 <img src="https://github.com/RaraPramita/Machine-Learning-Tri-Ratna-Sari-Pramita/blob/master/simple%20linier%20regression.PNG"/>
 
+Rumus untuk mencari Koefisien dan Intercept :
+
 
 ```
 Contoh Code Regression Linear:
