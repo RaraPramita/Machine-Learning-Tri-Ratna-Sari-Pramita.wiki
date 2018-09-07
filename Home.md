@@ -67,6 +67,9 @@ Keterangan :
 Fitur 1 dimensi atau 1 input saja disebut Univariate dan regressi yang dihasilkan disebut plane /Line sedangkan Fitur 
 lebih dari 1 dimensi disebut Multivariate dan regressi yang dihasilkan disebut hyperplane.
 
+Rumus Simple Regression Linear atau Univariate :
+
+
 ```
 Contoh Code Regression Linear:
 
